@@ -1,39 +1,40 @@
 # Код основной активности GameLevels.class
 ## В нем с помощью метода putExtra() метода Intent() мы передаем значения в другую активность
 
-`import android.content.Intent;`
+package hell.luc1fer.quiz;
 
-`import android.content.SharedPreferences;`
-`import android.os.Bundle;`
-`import android.text.TextUtils;`
-`import android.view.View;`
-`import android.view.Window;`
-`import android.view.WindowManager;`
-`import android.widget.Button;`
-`import android.widget.TextView;`
-`import android.widget.Toast;`
+import android.content.Intent;
+import android.content.SharedPreferences;
+import android.os.Bundle;
+import android.text.TextUtils;
+import android.view.View;
+import android.view.Window;
+import android.view.WindowManager;
+import android.widget.Button;
+import android.widget.TextView;
+import android.widget.Toast;
 
-`import androidx.annotation.Nullable;`
-`import androidx.appcompat.app.AppCompatActivity;`
+import androidx.annotation.Nullable;
+import androidx.appcompat.app.AppCompatActivity;
 
-`import com.android.billingclient.api.BillingClient;`
-`import com.android.billingclient.api.BillingClientStateListener;`
-`import com.android.billingclient.api.BillingFlowParams;`
-`import com.android.billingclient.api.Purchase;`
-`import com.android.billingclient.api.PurchasesUpdatedListener;`
-`import com.android.billingclient.api.SkuDetails;`
-`import com.android.billingclient.api.SkuDetailsParams;`
-`import com.android.billingclient.api.SkuDetailsResponseListener;`
+import com.android.billingclient.api.BillingClient;
+import com.android.billingclient.api.BillingClientStateListener;
+import com.android.billingclient.api.BillingFlowParams;
+import com.android.billingclient.api.Purchase;
+import com.android.billingclient.api.PurchasesUpdatedListener;
+import com.android.billingclient.api.SkuDetails;
+import com.android.billingclient.api.SkuDetailsParams;
+import com.android.billingclient.api.SkuDetailsResponseListener;
 
-`import java.util.ArrayList;`
-`import java.util.HashMap;`
-`import java.util.List;`
-`import java.util.Map;`
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
 
 
-`public class GameLevels extends AppCompatActivity {`
-    `private BillingClient mBillingClient;`
-   ` private Map<String, SkuDetails> mSkuDetailsMap = new HashMap<>();`
+public class GameLevels extends AppCompatActivity {
+    private BillingClient mBillingClient;
+    private Map<String, SkuDetails> mSkuDetailsMap = new HashMap<>();
 
     private String mSkuId = "support1";
 
@@ -274,10 +275,6 @@
         }
     }
 }
-`
-
-
-
 
 
 
