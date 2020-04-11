@@ -1,3 +1,5 @@
+
+***
 # Код основной активности GameLevels.class
 ## В нем с помощью метода putExtra() метода Intent() мы передаем значения в другую активность
 
@@ -650,3 +652,4 @@ public class Levels extends AppCompatActivity {
     }
 }
 `
+***
