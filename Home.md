@@ -1,8 +1,8 @@
 # Код основной активности GameLevels.class
 ## В нем с помощью метода putExtra() метода Intent() мы передаем значения в другую активность
 
-{
-import android.content.Intent;
+`import android.content.Intent;`
+
 import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.text.TextUtils;
