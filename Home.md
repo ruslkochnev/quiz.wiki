@@ -245,7 +245,7 @@
         } catch (Exception e) {
         }
     }
-}
+    }
 
 
 
@@ -253,7 +253,7 @@
 ## В нем с помощью метода getExtra() метода getIntent() мы получаем значения из предыдущей активности
 
 
-`
+
 
     public class Levels extends AppCompatActivity {
 
@@ -625,6 +625,6 @@
         } catch (Exception e) {
         }
     }
-}
-`
+    }
+
 ***
