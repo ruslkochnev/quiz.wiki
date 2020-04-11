@@ -1,7 +1,7 @@
 # Код основной активности GameLevels.class
 ## В нем с помощью метода putExtra() метода Intent() мы передаем значения в другую активность
 
-public class GameLevels extends AppCompatActivity {
+    public class GameLevels extends AppCompatActivity {
     private BillingClient mBillingClient;
     private Map<String, SkuDetails> mSkuDetailsMap = new HashMap<>();
 
