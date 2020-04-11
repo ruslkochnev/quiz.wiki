@@ -1,7 +1,7 @@
 # Код основной активности GameLevels.class
 ## В нем с помощью метода putExtra() метода Intent() мы передаем значения в другую активность
 
-`
+{
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.Bundle;
@@ -285,8 +285,8 @@ public class GameLevels extends AppCompatActivity {
 ## В нем с помощью метода getExtra() метода getIntent() мы получаем значения из предыдущей активности
 
 
-
-`package hell.luc1fer.quiz;
+`
+{
 
 import android.annotation.SuppressLint;
 import android.app.Dialog;
