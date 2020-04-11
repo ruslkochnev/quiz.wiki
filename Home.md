@@ -2,6 +2,7 @@
 ## В нем с помощью метода putExtra() метода Intent() мы передаем значения в другую активность
 
 `import android.content.Intent;`
+
 `import android.content.SharedPreferences;`
 `import android.os.Bundle;`
 `import android.text.TextUtils;`
@@ -30,9 +31,9 @@
 `import java.util.Map;`
 
 
-public class GameLevels extends AppCompatActivity {
-    private BillingClient mBillingClient;
-    private Map<String, SkuDetails> mSkuDetailsMap = new HashMap<>();
+`public class GameLevels extends AppCompatActivity {`
+    `private BillingClient mBillingClient;`
+   ` private Map<String, SkuDetails> mSkuDetailsMap = new HashMap<>();`
 
     private String mSkuId = "support1";
 
